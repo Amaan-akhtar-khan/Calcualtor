@@ -134,8 +134,6 @@ while True:
         break
 
 '''
-clear history feature
-save history to file
 GUI calculator
 GitHub upload
 README.md
